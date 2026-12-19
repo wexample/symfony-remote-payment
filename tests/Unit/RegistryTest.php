@@ -36,6 +36,9 @@ class RegistryTest extends TestCase
         $this->assertSame(['fake', 'bank'], array_keys($registry->getBalanceReaders()));
         $this->assertSame(['fake'], array_keys($registry->getGateways()));
         $this->assertFalse($registry->has('bank', \Wexample\SymfonyRemotePayment\Interface\PaymentGatewayInterface::class));
+        $this->assertSame('fake', $registry->findWebhookParser('fake')?->getName());
+        $this->assertNull($registry->findWebhookParser('bank'));
+        $this->assertNull($registry->findWebhookParser('nope'));
 
         $this->expectException(\InvalidArgumentException::class);
         $registry->getGateway('bank');

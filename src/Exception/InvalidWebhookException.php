@@ -2,6 +2,8 @@
 
 namespace Wexample\SymfonyRemotePayment\Exception;
 
-class InvalidWebhookException extends \RuntimeException
+use Wexample\SymfonyRemoteWebhook\Exception\InvalidWebhookException as BaseInvalidWebhookException;
+
+class InvalidWebhookException extends BaseInvalidWebhookException
 {
 }

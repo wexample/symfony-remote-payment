@@ -39,6 +39,14 @@ class PaymentProviderRegistry extends AbstractCapabilityRegistry
         return $this->get($name, WebhookParserInterface::class);
     }
 
+    /**
+     * Null for a provider unknown or notifying nothing: what its webhook route answers 404 to.
+     */
+    public function findWebhookParser(string $name): ?WebhookParserInterface
+    {
+        return $this->find($name, WebhookParserInterface::class);
+    }
+
     public function getBalanceReader(string $name): BalanceReaderInterface
     {
         return $this->get($name, BalanceReaderInterface::class);

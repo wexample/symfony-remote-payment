@@ -4,12 +4,15 @@ namespace Wexample\SymfonyRemotePayment\Interface;
 
 use Wexample\SymfonyRemotePayment\Class\PaymentNotification;
 use Wexample\SymfonyRemotePayment\Exception\InvalidWebhookException;
+use Wexample\SymfonyRemoteWebhook\Interface\WebhookParserInterface as BaseWebhookParserInterface;
 
 /**
  * A provider notifying payment changes by webhook. Payment state is driven by
  * these, never by the browser.
+ *
+ * @extends BaseWebhookParserInterface<PaymentNotification|null>
  */
-interface WebhookParserInterface extends PaymentProviderInterface
+interface WebhookParserInterface extends PaymentProviderInterface, BaseWebhookParserInterface
 {
     /**
      * Verifies the signature and reduces the event to a notification.
