@@ -22,6 +22,7 @@
   ],
   "require": {
     "php": ">=8.5",
+    "wexample/php-remote": ">=4.0.0",
     "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-remote": ">=2.4.0"
   },
