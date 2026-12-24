@@ -3,7 +3,7 @@
   "description": "Payment provider contracts: collect payments, read webhooks, read the merchant balance for bookkeeping",
   "type": "library",
   "license": "MIT",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyRemotePayment\\": "src/"
@@ -23,7 +23,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/php-remote": ">=5.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
     "wexample/symfony-remote": ">=3.0.0",
     "wexample/symfony-remote-webhook": ">=2.0.0"
   },

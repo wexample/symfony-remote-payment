@@ -1,6 +1,6 @@
 # symfony-remote-payment
 
-Version: 4.0.0
+Version: 4.0.1
 
 Payment provider contracts: collect payments, read webhooks, read the merchant balance for bookkeeping
 
